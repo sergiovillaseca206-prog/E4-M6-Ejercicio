@@ -1,0 +1,42 @@
+[
+  {
+    "usuario": "reclamo  2",
+    "mensaje": "primer error en el diseño."
+  },
+  {
+    "usuario": "reclamo  3",
+    "mensaje": "miercoles, arreglando diseño\r\n"
+  },
+  {
+    "usuario": "prueba n1",
+    "mensaje": "al parecer no funciona"
+  },
+  {
+    "usuario": "prueba n2",
+    "mensaje": "sigue el problema "
+  },
+  {
+    "usuario": "prueba n3 ",
+    "mensaje": "funciono el diseño pero es muy oscuro"
+  },
+  {
+    "usuario": "prueba n4 ",
+    "mensaje": "se ve mas descente"
+  },
+  {
+    "usuario": "nueva prueba ",
+    "mensaje": "borrar mensajes"
+  },
+  {
+    "usuario": "nueva prueba 2",
+    "mensaje": "nose que hice"
+  },
+  {
+    "usuario": "nueba prueba 3",
+    "mensaje": "agregue un boton para eliminar el mensaje, si funciona... la nueva prueba 4 no existira y nos saltamos a nueva prueba 5"
+  },
+  {
+    "usuario": "nueva prueba 5",
+    "mensaje": "Funciono xD"
+  }
+]
